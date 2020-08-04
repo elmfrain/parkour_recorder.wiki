@@ -12,6 +12,8 @@ Recording is the main feature of this mod. It will capture the player's position
 
 It is that simple! However, we may need to save the recording for later use (we don't want it to be deleted after shutting down the game).
 
+**Note**: The mod is currently not capable of capturing left/right clicks or hot-bar selection yet.
+
 ## How to Save Recording
 * Press the `Save Recording` key-bind (set to M by default). A `Save Recording` Gui will appear.
 > ![Save Recording Gui](https://github.com/elmfrain/parkour_recorder/wiki/recording/save_recording_gui.png)
@@ -20,5 +22,3 @@ It is that simple! However, we may need to save the recording for later use (we 
 > ![Saving Recording](https://github.com/elmfrain/parkour_recorder/wiki/recording/saving_recording.png)
 
 * Name your recording (it cannot be empty!). Then press enter or click `Name`. The  recording will disappear from the list, but now a copy will be saved to `[MC Directory]/parkour_saves` and can be accessed in the `Load Recording` Gui.
-
-**Note**: The mod is currently not capable of capturing left/right clicks or hot-bar selection yet.
