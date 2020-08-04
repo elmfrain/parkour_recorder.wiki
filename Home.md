@@ -1,6 +1,6 @@
-## Parkour Recorder Home
+# Parkour Recorder Home
 
-![Parkour Recorder Logo](https://media.forgecdn.net/attachments/306/74/banner.png)
+![Banner](https://github.com/elmfrain/parkour_recorder/wiki/banner.png)
 
 Welcome to the Parkour Recorder Wiki! 
 
