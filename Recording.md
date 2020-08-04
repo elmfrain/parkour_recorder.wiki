@@ -5,7 +5,7 @@ Recording is the main feature of this mod.
 > ![Recording Hud](https://github.com/elmfrain/parkour_recorder/wiki/recording/recording-hud.png)
 
 * Record yourself. Walk, jump, fly, sneak, or stand still, your choice.
-![Recording Example](https://github.com/elmfrain/parkour_recorder/wiki/recording/example.png)
+> ![Recording Example](https://github.com/elmfrain/parkour_recorder/wiki/recording/example.png)
 
 * Stop the recording when desired by pressing the "Record" key-bind again. The session indicator will changed to "Stopped" followed by the name of the recording.
 > ![Stopped Hud](https://github.com/elmfrain/parkour_recorder/wiki/recording/stopped.png)
