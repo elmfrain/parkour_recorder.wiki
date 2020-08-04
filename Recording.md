@@ -7,7 +7,7 @@ Recording is the main feature of this mod. It will capture the player's position
 * Record yourself. Walk, jump, fly, sneak, or stand still, your choice.
 > ![Recording Example](https://github.com/elmfrain/parkour_recorder/wiki/recording/example1.png)
 
-* Stop the recording when desired by pressing the "Record" key-bind again. The session indicator will changed to `Stopped` followed by the name of the recording.
+* Stop the recording when desired by pressing the "Record" key-bind again. The session indicator will be changed to `Stopped` followed by the name of the recording.
 > ![Stopped Hud](https://github.com/elmfrain/parkour_recorder/wiki/recording/stopped.png)
 
 It is that simple! However, we may need to save the recording for later use (we don't want it to be deleted after shutting down the game).
