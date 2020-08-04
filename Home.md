@@ -16,5 +16,5 @@ Parkour Recorder is a mod for modern versions of Minecraft (1.15.2 - 1.16.1) tha
 Learning how to use this mod is easy! First off, we need to know how to use its basic functionality to understand its purpose. The following links are references to other parts of this wiki that will teach you how to use this mod. It is recommended to click these links in order.
 
 * [How To Record](https://github.com/elmfrain/parkour_recorder/wiki/Recording#how-to-record)
-* [How To Play Recording](https://github.com/elmfrain/parkour_recorder/wiki/Playback#how-to-playback-recording)
+* [How To Play Recording](https://github.com/elmfrain/parkour_recorder/wiki/Playback#how-to-play-recording)
 * [How To Save Recording](https://github.com/elmfrain/parkour_recorder/wiki/Recording#how-to-save-recording)
