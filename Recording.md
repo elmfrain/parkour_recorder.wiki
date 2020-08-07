@@ -11,6 +11,7 @@ Recording is the main feature of this mod. It will capture the player's position
 > ![Stopped Hud](https://github.com/elmfrain/parkour_recorder/wiki/recording/stopped.png)
 
 It is that simple! However, we may need to save the recording for later use (we don't want it to be deleted after shutting down the game).
+> * If you came from **Getting Started** click [here](https://github.com/elmfrain/parkour_recorder/wiki#getting-started) to go back.
 
 **Note**: The mod is currently not capable of capturing left/right clicks or hot-bar selection yet.
 
