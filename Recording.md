@@ -23,3 +23,5 @@ It is that simple! However, we may need to save the recording for later use (we 
 > ![Saving Recording](https://github.com/elmfrain/parkour_recorder/wiki/recording/saving_recording.png)
 
 * Name your recording (it cannot be empty!). Then press enter or click `Name`. The  recording will disappear from the list, but now a copy will be saved to `[MC Directory]/parkour_saves` and can be accessed in the `Load Recording` Gui.
+
+> * If you came from **Getting Started** click [here](https://github.com/elmfrain/parkour_recorder/wiki#getting-started) to go back.
