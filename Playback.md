@@ -20,4 +20,6 @@ If you want to playback a recording you just made, you don't need to do the foll
 * The mod will continue playback until it reaches the finish flag (as shown below) that appears at the ending location of the recording, or if the `Play` key-bind is pressed during playback, the mod stops it. When playback has stopped, you regain control of the player and the session indicator will be changed to `Stopped` followed by the recording name.
 > ![Finish Flag Hud](https://github.com/elmfrain/parkour_recorder/wiki/playback/finish.png)
 
+> * If you came from **Getting Started** click [here](https://github.com/elmfrain/parkour_recorder/wiki#getting-started) to go back.
+
 **Note**: If the mod detects that the player is kicked back (usually by a server's anti-cheat or by lag) the mod cancels playback automatically to prevent from being kicked. The mod detects a kick-back when the player is teleported more than 5 blocks away from the prerecorded path, but if the mod detects that the player teleported greater than 7 blocks away from the path, it assumes that it is expected and playback will continue.
