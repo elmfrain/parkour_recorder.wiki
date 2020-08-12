@@ -3,7 +3,7 @@ A recording is useless if we can't play it back. So, this mod allows that! Durin
 ## How to Open a Recording
 There are two ways to open a recording (depends if it's saved or not). The following will make use of two, similar Guis.
 
-**Note**: If you want to playback a recording you just made, you don't need to do the following. The mod automatically loads the recording after it has been stopped.
+**Note**: If you want to open a recording you just made, you don't need to do the following. The mod automatically loads the recording after it has been stopped.
 
 ### Open Recording From Record History
  * Press the `Save` key-bind and the `Save Recording` Gui will appear.
@@ -22,7 +22,7 @@ Opening a saved recording is very similar to [Open Recording From History](https
 > * If you came from **Getting Started** click [here](https://github.com/elmfrain/parkour_recorder/wiki#getting-started) to go back.
 
 ## How to Play Recording
-* If a recording is loaded, press the `Play` key-bind (set to P by default). The session indicator will appear on the top-right of the screen saying that the mod is currently `Waiting For Player` followed by the recording name. If it doesn't appear, it means that the mod doesn't have a recording loaded and you have to [record](https://github.com/elmfrain/parkour_recorder/wiki/Recording) one first.
+* If a recording is loaded, press the `Play` key-bind (set to P by default). The session indicator will appear on the top-right of the screen saying that the mod is currently `Waiting For Player` followed by the recording name. If it doesn't appear, it means that the mod doesn't have a recording loaded and you have to [open](https://github.com/elmfrain/parkour_recorder/wiki/Playback#how-to-open-a-recording) one first.
 > ![Waiting For Player Hud](https://github.com/elmfrain/parkour_recorder/wiki/playback/waiting_for_player_hud.png)
 
 * A green arrow (as shown below) will appear at the starting location of the recording. Go towards it and the mod will begin playback when you are within a ¼ block radius of the top center of the shaded cube.
