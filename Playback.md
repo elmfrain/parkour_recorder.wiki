@@ -1,9 +1,11 @@
 A recording is useless if we can't play it back. So, this mod allows that! During playback, the mod will set the player's position and keystrokes every client tick from the recording.
 
 ## How to Open a Recording
-If you want to playback a recording you just made, you don't need to do the following. The mod automatically loads the recording after it's made.
+There are two ways to open a recording (depends if it's saved or not). The following will make use of two, similar Guis.
 
-### How to Open Recording From Record History
+**Note**: If you want to playback a recording you just made, you don't need to do the following. The mod automatically loads the recording after it has been stopped.
+
+### Open Recording From Record History
  * Press the `Save` key-bind and the `Save Recording` Gui will appear.
  > ![Save Recording Gui](https://github.com/elmfrain/parkour_recorder/wiki/playback/select_recording_from_history.png)
 
@@ -11,6 +13,11 @@ If you want to playback a recording you just made, you don't need to do the foll
 > ![Open Recording](https://github.com/elmfrain/parkour_recorder/wiki/playback/select_recording_selection.png)
 
 **Note**: All unsaved recordings are shown from oldest (from the top) to latest (to the bottom). If the list contains more than 32 records, it will delete the oldest recording on the list.
+
+### Open A Saved Recording
+Opening a saved recording is very similar to [Open Recording From History](https://github.com/elmfrain/parkour_recorder/wiki/Playback#how-to-open-recording-from-record-history), and the only thing different is that you press the `Load Recording` keybind (set to N by default) and the `Load Recording` Gui will appear (as shown below).
+
+> ![Open Recording](https://github.com/elmfrain/parkour_recorder/wiki/playback/select_recording.png)
 
 ## How to Play Recording
 * If a recording is loaded, press the `Play` key-bind (set to P by default). The session indicator will appear on the top-right of the screen saying that the mod is currently `Waiting For Player` followed by the recording name. If it doesn't appear, it means that the mod doesn't have a recording loaded and you have to [record](https://github.com/elmfrain/parkour_recorder/wiki/Recording) one first.
