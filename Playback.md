@@ -5,7 +5,12 @@ If you want to playback a recording you just made, you don't need to do the foll
 
 ### How to Open Recording From Record History
  * Press the `Save` key-bind and the `Save Recording` Gui will appear.
- > ![Waiting For Player Hud](https://github.com/elmfrain/parkour_recorder/wiki/playback/select_recording_from_history.png)
+ > ![Save Recording Gui](https://github.com/elmfrain/parkour_recorder/wiki/playback/select_recording_from_history.png)
+
+ * From the `Record History` section, select one of the recordings. The mod will highlight the recording you selected and will display some information about the recording under the `Information` section. Then click on `Open` and the mod will load the recording.
+> ![Open Recording](https://github.com/elmfrain/parkour_recorder/wiki/playback/select_recording_from_history_2.png)
+
+**Note**: All unsaved recordings are shown from oldest (from the top) to latest (to the bottom). If the list contains more than 32 recording, it will delete the oldest recording on the list.
 
 ## How to Play Recording
 * If a recording is loaded, press the `Play` key-bind (set to P by default). The session indicator will appear on the top-right of the screen saying that the mod is currently `Waiting For Player` followed by the recording name. If it doesn't appear, it means that the mod doesn't have a recording loaded and you have to [record](https://github.com/elmfrain/parkour_recorder/wiki/Recording) one first.
