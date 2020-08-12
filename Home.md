@@ -19,5 +19,5 @@ How To...
 * [Record](https://github.com/elmfrain/parkour_recorder/wiki/Recording#how-to-record)
 * [Play Recording](https://github.com/elmfrain/parkour_recorder/wiki/Playback#how-to-play-recording)
 * [Save Recording](https://github.com/elmfrain/parkour_recorder/wiki/Recording#how-to-save-recording)
-* [Open A Recording](https://github.com/elmfrain/parkour_recorder/wiki/Playback#how-to-open-recording)
+* [Open A Recording From History](https://github.com/elmfrain/parkour_recorder/wiki/Playback#how-to-open-recording)
 * [Open A Saved Recording](https://github.com/elmfrain/parkour_recorder/wiki/Playback/_edit#open-a-saved-recording)
