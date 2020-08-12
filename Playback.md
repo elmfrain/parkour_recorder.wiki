@@ -37,3 +37,11 @@ Opening a saved recording is very similar to [Open Recording From History](https
 > * If you came from **Getting Started** click [here](https://github.com/elmfrain/parkour_recorder/wiki#getting-started) to go back.
 
 **Note**: If the mod detects that the player is kicked back (usually by a server's anti-cheat or by lag) the mod cancels playback automatically to prevent from being kicked. The mod detects a kick-back when the player is teleported more than 5 blocks away from the prerecorded path, but if the mod detects that the player teleported greater than 7 blocks away from the path, it assumes that it is expected and playback will continue.
+
+# Overriding
+Overriding is one of the main features of this mod that is very useful for helping us progress through tough parkour maps without backtracking. The feature allows the user to correct a mistake within a recording by allowing us to take control of the player right before it occurs.
+
+* Play the recording, and wait for the player to reach the location right before the mistake happens.
+
+* When the player reaches the location we desire, click on the `Override` keybind (set to the 'up' arrow on the mouse by default). The session indicator will changed from 'Playing' to 'Overriding' followed by the recording name, and you will instantly gain control of the player.
+> ![Overriding Hud](https://github.com/elmfrain/parkour_recorder/wiki/playback/overriding_hud.png)
