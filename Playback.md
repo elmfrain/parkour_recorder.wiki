@@ -1,6 +1,6 @@
 A recording is useless if we can't play it back. So, this mod allows that! During playback, the mod will set the player's position and keystrokes every client tick from the recording.
 
-## How to Open and Load A Recording
+## How to Open a Recording
 If you want to playback a recording you just made, you don't need to do the following. The mod automatically loads the recording after it's made.
 
 ### How to Open Recording From Record History
