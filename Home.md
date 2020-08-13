@@ -22,3 +22,4 @@ How To...
 * [Open A Recording From History](https://github.com/elmfrain/parkour_recorder/wiki/Playback#how-to-open-recording)
 * [Open A Saved Recording](https://github.com/elmfrain/parkour_recorder/wiki/Playback/_edit#open-a-saved-recording)
 * [Override](https://github.com/elmfrain/parkour_recorder/wiki/Playback#overriding)
+* [Use the Timeline Gui](https://github.com/elmfrain/parkour_recorder/wiki/Timeline#workflow)
