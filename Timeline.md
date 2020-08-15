@@ -27,6 +27,8 @@ While previewing, you can click the `Start Here` button on the top (after the na
 
 > ![Start Here](https://raw.githubusercontent.com/wiki/elmfrain/parkour_recorder/timeline/start_here.png)
 
+**Tip**: When selecting a frame to start from, chose the one where the player is on the ground so that the starting location isn't in mid-air. Starting in mid-air could cause you to get kicked from a server.
+
 Once `Start Here` has been pressed, you will notice the green arrow (that will appear while `Waiting For Player`, shown below) will move to the selected location during preview. You will now be able to start here instead of having to start all the way at the beginning of the recording.
 
 
