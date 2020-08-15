@@ -5,7 +5,7 @@ When the mod doesn't have a recording loaded, the Timeline Gui will not do anyth
 
 > ![No Recording](https://raw.githubusercontent.com/wiki/elmfrain/parkour_recorder/timeline/no_recording.png)
 
-It will tell you that no recording is loaded and all the controls are disabled. In order to load a recording you have to [open](https://github.com/elmfrain/parkour_recorder/wiki/Playback#how-to-open-a-recording) or [record](https://github.com/elmfrain/parkour_recorder/wiki/Recording#how-to-record) one first.
+It will tell you that no recording is loaded and all the controls are disabled. In order to load a recording, you have to [open](https://github.com/elmfrain/parkour_recorder/wiki/Playback#how-to-open-a-recording) or [record](https://github.com/elmfrain/parkour_recorder/wiki/Recording#how-to-record) one first.
 
 ***
 
