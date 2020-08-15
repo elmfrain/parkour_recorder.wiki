@@ -46,5 +46,7 @@ Overriding is one of the main features of this mod that is very useful for helpi
 * When the player reaches the location we desire, click on the `Override` key-bind (set to the 'up' arrow on the mouse by default). The session indicator will change from 'Playing' to 'Overriding' followed by the recording name, and you will instantly gain control of the player.
 > ![Overriding Hud](https://github.com/elmfrain/parkour_recorder/wiki/playback/overriding_hud.png)
 
+**Note**: The instant you start overriding, the mod will make a partial copy of the original (from the beginning to the instant overriding was started) and then the mod will start recording the rest until stopped.
+
 * When we want to quit overriding, you can press the `Record` key-bind (set to R by default) or the `Override` key-bind. The session indicator will change to `Stopped` followed by the new, overridden recording name.
 > ![Stopped Hud](https://github.com/elmfrain/parkour_recorder/wiki/recording/stopped.png)
