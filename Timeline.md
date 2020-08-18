@@ -5,7 +5,7 @@ When the mod doesn't have a recording loaded, the Timeline Gui will not do anyth
 
 > ![No Recording](https://raw.githubusercontent.com/wiki/elmfrain/parkour_recorder/timeline/no_recording.png)
 
-It will tell you that no recording is loaded and all the controls are disabled. In order to load a recording you have to [open](https://github.com/elmfrain/parkour_recorder/wiki/Playback#how-to-open-a-recording) or [record](https://github.com/elmfrain/parkour_recorder/wiki/Recording#how-to-record) one first.
+It will tell you that no recording is loaded and all the controls are disabled. In order to load a recording, you have to [open](https://github.com/elmfrain/parkour_recorder/wiki/Playback#how-to-open-a-recording) or [record](https://github.com/elmfrain/parkour_recorder/wiki/Recording#how-to-record) one first.
 
 ***
 
@@ -26,6 +26,8 @@ In addition to seeking, there is a settings menu that will appear when the `gear
 While previewing, you can click the `Start Here` button on the top (after the name of the recording) to set the recording's starting position to the selected frame. This is useful for when a parkour map has checkpoints; you can select the frame where the player is at the last checkpoint so that you don't have to save multiple recordings for each checkpoint on the same map.
 
 > ![Start Here](https://raw.githubusercontent.com/wiki/elmfrain/parkour_recorder/timeline/start_here.png)
+
+**Tip**: When selecting a frame to start from, chose the one where the player is on the ground so that the starting location isn't in mid-air. Starting in mid-air could cause you to get kicked from a server.
 
 Once `Start Here` has been pressed, you will notice the green arrow (that will appear while `Waiting For Player`, shown below) will move to the selected location during preview. You will now be able to start here instead of having to start all the way at the beginning of the recording.
 
