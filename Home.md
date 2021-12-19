@@ -4,7 +4,7 @@
 
 Welcome to the Parkour Recorder Wiki! 
 
-Parkour Recorder is a mod for modern versions of Minecraft (1.15.2 - 1.16.1) that gives you the tools to record, playback, and aid in parkour.
+Parkour Recorder is a mod for modern versions of Minecraft (1.17.1 - 1.18.1) that gives you the tools to record, playback, and aid in parkour.
 
 ## Main Features
 * Record player movements and keystrokes
